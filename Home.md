@@ -20,4 +20,8 @@ Playwright is a Node. js library to automate Chromium, Firefox, and WebKit with 
 * The autowait feature checks first if it is attached to the DOM, visible, stable, enabled, ready to receive the events 
 * Then performs the action (e.g click) - https://playwright.dev/docs/actionability
 
+## Limitations
+* Playwright does not support legacy Microsoft Edge or IE11
+* Doesn't support to test on real mobile devices
+
 Ref - https://playwright.dev/
