@@ -9,4 +9,16 @@
 </pre>
 * That's it, it will install playwright and also create the folder structure.
 
-## Running the example test
+## 2. Directory Structure
+* `tests` - All the spec files need to be placed here.
+* `package.json` - Has the dependencies required for the project
+* `playwright.config.js` - The file that has all the test configuration information.
+
+## 3. Playwright config file
+* `testDir: './tests'` - specifies the directory where all the tests are available.
+* `timeOut: 30*1000` - specifies the maximium time a test can run for
+* `expect: {timeOut:5000}` - Maximum time to wait for the expect condition validation
+* `reporter: html` - The test html report
+* `use: { browsername: 'chromium'}` - The use block specifies the browser to be used etc.
+
+ 
